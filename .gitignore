@@ -11,3 +11,4 @@ wheels/
 
 # Added for Boot.Dev
 game_state.jsonl
+game_events.jsonl
